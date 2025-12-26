@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Отзывы о магазине | Детский мир</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+<div id="wrapper">
+  <!-- Шапка (как на главной) -->
+  <header id="header">
+    <nav class="nav">
+      <ul class="nav-list">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог игрушек</a></li>
+        <li><a href="about.html">О магазине</a></li>
+        <li><a href="reviews.html" class="active">Отзывы</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Хлебные крошки -->
+  <div id="navigation">
+    <nav aria-label="Хлебные крошки">
+      <ol class="breadcrumbs">
+        <li><a href="index.html">Главная</a></li>
+        <li aria-current="page">Отзывы</li>
+      </ol>
+    </nav>
+  </div>
+
+  <!-- Основной контент -->
+  <div id="content">
+    <h1 class="page-title">Отзывы наших клиентов</h1>
+    
+
+
+      <!-- Список отзывов -->
+      <div class="reviews-list">
+        <!-- Отзыв 1 -->
+        <article class="review-card">
+          <div class="review-header">
+            <div class="review-author">
+             
+              <div>
+                <h3>Анна К.</h3>
+                <div class="review-rating">
+                  ★★★★★
+                  <span class="review-date">15.05.2024</span>
+                </div>
+              </div>
+            </div>
+            <span class="review-category">О товарах</span>
+          </div>
+          <div class="review-content">
+            <h4>Конструктор "Замок принцессы"</h4>
+            <p>Потрясающий конструктор! Дочка (5 лет) в восторге. Качество дерева отличное, все детали хорошо обработаны, нет заусенцев. Собирали всей семьёй три вечера подряд - ни одной ссоры!</p>
+          </div>
+      
+        </article>
+
+        <!-- Отзыв 2 -->
+        <article class="review-card">
+          <div class="review-header">
+            <div class="review-author">
+              
+              <div>
+                <h3>Иван П.</h3>
+                <div class="review-rating">
+                  ★★★★☆
+                  <span class="review-date">10.05.2024</span>
+                </div>
+              </div>
+            </div>
+            <span class="review-category">О доставке</span>
+          </div>
+          <div class="review-content">
+            <h4>Кукла "Принцесса Эльза"</h4>
+            <p>Заказали куклу в подарок на день рождения. Доставили раньше срока! Упаковка целая, кукла соответствует описанию. Единственное - волосы немного спутались при транспортировке, но это мелочь.</p>
+          </div>
+        </article>
+
+        <!-- Отзыв 3 -->
+        <article class="review-card">
+          <div class="review-header">
+            <div class="review-author">
+            
+              <div>
+                <h3>Светлана М.</h3>
+                <div class="review-rating">
+                  ★★★★★
+                  <span class="review-date">03.05.2024</span>
+                </div>
+              </div>
+            </div>
+            <span class="review-category">О сервисе</span>
+          </div>
+          <div class="review-content">
+            <p>Хочу поблагодарить консультанта Марину за помощь в выборе развивающего набора для сына. Учитывала все наши пожелания (аллергия на некоторые материалы) и подобрала идеальный вариант. Теперь только к вам!</p>
+          </div>
+        </article>
+      </div>
+
+    
+
+      <!-- Форма отзыва -->
+      <div class="review-form-container">
+        <h2>Оставить отзыв</h2>
+        <form class="review-form">
+          <div class="form-group">
+            <label for="review-name">Ваше имя</label>
+            <input type="text" id="review-name" required>
+          </div>
+          <div class="form-group">
+            <label for="review-email">Email (не публикуется)</label>
+            <input type="email" id="review-email" required>
+          </div>
+          <div class="form-group">
+            <label>Оценка</label>
+            <div class="rating-stars">
+              <span data-value="1">☆</span>
+              <span data-value="2">☆</span>
+              <span data-value="3">☆</span>
+              <span data-value="4">☆</span>
+              <span data-value="5">☆</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="review-text">Ваш отзыв</label>
+            <textarea id="review-text" rows="5" required></textarea>
+          </div>
+          <div class="form-group">
+            <label>Прикрепить фото (макс. 3)</label>
+            <input type="file" multiple accept="image/*">
+          </div>
+          <button type="submit" class="submit-btn">Отправить отзыв</button>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <!-- Подвал (как на главной) -->
+  <footer id="footer">
+    <div class="footer-content">
+      <div class="footer-column">
+        <h3>Магазин</h3>
+        <ul>
+          <li><a href="about.html">О нас</a></li>
+          <li><a href="reviews.html">Отзывы</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Помощь</h3>
+        <ul>
+          <li><a href="delivery.html">Доставка</a></li>
+          <li><a href="payment.html">Оплата</a></li>
+          <li><a href="return.html">Возврат</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>© 2024 Зеленый слоник. Все права защищены</p>
+    </div>
+  </footer>
+</div>
+</body>
+</html>

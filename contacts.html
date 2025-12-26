@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты | Детский мир</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+<div id="wrapper">
+  <!-- Шапка (как на главной) -->
+  <header id="header">
+    <nav class="nav">
+      <ul class="nav-list">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог игрушек</a></li>
+        <li><a href="about.html">О магазине</a></li>
+        <li><a href="reviews.html">Отзывы</a></li>
+        <li><a href="contacts.html" class="active">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Хлебные крошки -->
+  <div id="navigation">
+    <nav aria-label="Хлебные крошки">
+      <ol class="breadcrumbs">
+        <li><a href="index.html">Главная</a></li>
+        <li aria-current="page">Контакты</li>
+      </ol>
+    </nav>
+  </div>
+
+  <!-- Основной контент -->
+  <div id="content">
+    <h1 class="page-title">Наши контакты</h1>
+    
+    <section class="contacts-section">
+      <div class="contacts-container">
+        <!-- Контактная информация -->
+        <div class="contact-info">
+          <div class="contact-card">
+            <div class="contact-icon">📍</div>
+            <h3>Адрес</h3>
+            <p>г. Нальчик, ул. Детская, д. 15<br>ТЦ "Радуга", 3 этаж</p>
+          </div>
+          
+          <div class="contact-card">
+            <div class="contact-icon">🕒</div>
+            <h3>Часы работы</h3>
+            <p>Пн-Пт: 10:00 - 20:00<br>Сб-Вс: 10:00 - 18:00</p>
+          </div>
+          
+          <div class="contact-card">
+            <div class="contact-icon">📞</div>
+            <h3>Телефоны</h3>
+            <p>+7 (928) 720-00-89<br>+7 (928) 720-00-98 (бесплатно)</p>
+          </div>
+          
+          <div class="contact-card">
+            <div class="contact-icon">✉️</div>
+            <h3>Электронная почта</h3>
+            <p>nemominigun@mail.ru<br>rusiber456@gmail.com</p>
+          </div>
+        </div>
+
+        <!-- Карта -->
+        <div class="contact-map">
+          <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A1a2b3c4d5e6f7g8h9i0j&amp;source=constructor" 
+                  width="100%" 
+                  height="400" 
+                  frameborder="0"
+                  style="border-radius: 8px;"
+                  allowfullscreen=""></iframe>
+        </div>
+      </div>
+
+      <!-- Форма обратной связи -->
+      <div class="contact-form-container">
+        <h2>Форма обратной связи</h2>
+        <form class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact-name">Ваше имя *</label>
+              <input type="text" id="contact-name" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-phone">Телефон *</label>
+              <input type="tel" id="contact-phone" required>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="contact-email">Email</label>
+            <input type="email" id="contact-email">
+          </div>
+          
+          <div class="form-group">
+            <label for="contact-message">Сообщение *</label>
+            <textarea id="contact-message" rows="5" required></textarea>
+          </div>
+          
+          <button type="submit" class="submit-btn">Отправить сообщение</button>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <!-- Подвал (как на главной) -->
+  <footer id="footer">
+    <div class="footer-content">
+      <div class="footer-column">
+        <h3>Магазин</h3>
+        <ul>
+          <li><a href="about.html">О нас</a></li>
+          <li><a href="reviews.html">Отзывы</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Помощь</h3>
+        <ul>
+          <li><a href="delivery.html">Доставка</a></li>
+          <li><a href="payment.html">Оплата</a></li>
+          <li><a href="return.html">Возврат</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>© 2024 Зеленый слоник. Все права защищены</p>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
